@@ -1,6 +1,6 @@
 ### <div align="center">I'm Rahul — Software Developer, Data Analyst & ML Enthusiast</div>
 <p align="center">
-  Building practical software, offline-first tools, and AI-powered applications. Seeking collaborative opportunities in 🌐 open source.
+  Building practical software, offline-first tools, and AI-powered applications.
 </p>
 
 - 🌱 Currently building **Android & Indie Apps**, **Embedded IoT Projects (ESP32 / Raspberry Pi)**, and **Offline-First Tools**
